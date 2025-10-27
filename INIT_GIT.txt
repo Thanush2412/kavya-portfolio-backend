@@ -1,0 +1,22 @@
+Run these commands in PowerShell from the backend folder:
+
+# Initialize git
+git init
+
+# Add all files
+git add .
+
+# Commit
+git commit -m "Initial commit: Portfolio backend API with Firebase and Brevo integration"
+
+# Add remote
+git remote add origin https://github.com/Thanush2412/kavya-portfolio-backend.git
+
+# Force push (since repository was deleted)
+git push -u origin main --force
+
+Notes:
+- All API keys have been removed from source files
+- Users must create .env file from env.example
+- No secrets are in the repository
+
